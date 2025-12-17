@@ -1,0 +1,36 @@
+# Core dependencies
+fastapi>=0.104.0
+uvicorn>=0.24.0
+python-multipart>=0.0.6
+
+# Video/Audio processing
+moviepy>=1.0.3
+pydub>=0.25.1
+yt-dlp>=2024.1.0
+
+# Transcription
+openai-whisper>=20231117
+openai>=1.3.0
+
+# LLM Analysis
+anthropic>=0.39.0
+tiktoken>=0.5.0
+
+# Data processing
+pandas>=2.1.0
+numpy>=1.26.0
+
+# Utilities
+python-dotenv>=1.0.0
+pydantic>=2.5.0
+pydantic-settings>=2.1.0
+rich>=13.7.0
+click>=8.1.0
+aiofiles>=23.2.0
+
+# Japanese language support
+sudachipy>=0.6.8
+sudachidict-core>=20240109
+fugashi>=1.3.0
+unidic-lite>=1.0.8
+jaconv>=0.3.4

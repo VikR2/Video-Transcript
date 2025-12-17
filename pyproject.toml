@@ -1,0 +1,73 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "video-transcript-analyzer"
+version = "1.0.0"
+description = "Video to transcript app with trading indicators and language learning analysis"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [
+    {name = "Video Transcript Team"}
+]
+keywords = ["video", "transcript", "whisper", "trading", "japanese", "language-learning"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+]
+
+dependencies = [
+    "fastapi>=0.104.0",
+    "uvicorn>=0.24.0",
+    "python-multipart>=0.0.6",
+    "moviepy>=1.0.3",
+    "pydub>=0.25.1",
+    "yt-dlp>=2024.1.0",
+    "openai-whisper>=20231117",
+    "openai>=1.3.0",
+    "anthropic>=0.39.0",
+    "tiktoken>=0.5.0",
+    "pandas>=2.1.0",
+    "numpy>=1.26.0",
+    "python-dotenv>=1.0.0",
+    "pydantic>=2.5.0",
+    "pydantic-settings>=2.1.0",
+    "rich>=13.7.0",
+    "click>=8.1.0",
+    "aiofiles>=23.2.0",
+    "sudachipy>=0.6.8",
+    "sudachidict-core>=20240109",
+    "fugashi>=1.3.0",
+    "unidic-lite>=1.0.8",
+    "jaconv>=0.3.4",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.4.0",
+    "pytest-asyncio>=0.21.0",
+    "black>=23.0.0",
+    "ruff>=0.1.0",
+]
+
+[project.scripts]
+vta = "video_transcript_analyzer.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.black]
+line-length = 100
+target-version = ['py310', 'py311', 'py312']
+
+[tool.ruff]
+line-length = 100
+select = ["E", "F", "W", "I", "N", "UP", "B", "C4"]
+ignore = ["E501"]
